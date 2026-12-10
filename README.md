@@ -1,10 +1,20 @@
+<div align="center">
+
 # KnowledgeFlow
 
-![KnowledgeFlow：把 ChatGPT 长对话变成一张知识树。打开知识画布，点击同步对话，点节点看详情。](docs/knowledgeflow-overview.svg)
+**把 ChatGPT 长对话变成一张知识树。**
 
-[![版本 0.4.0](https://img.shields.io/badge/版本-v0.4.0-0e7490)](manifest.json)
-[![Chrome 扩展](https://img.shields.io/badge/Chrome-扩展-285781)](manifest.json)
-[![MIT 许可证](https://img.shields.io/badge/许可证-MIT-147d65)](LICENSE)
+不用来回翻聊天，按主题找结论。
+
+[![Version 0.4.0](https://img.shields.io/badge/version-v0.4.0-0e7490)](manifest.json)
+[![Chrome extension](https://img.shields.io/badge/Chrome-extension-285781)](manifest.json)
+[![MIT license](https://img.shields.io/badge/license-MIT-147d65)](LICENSE)
+
+[下载 ZIP](https://github.com/whatoas/KnowledgeFlow/archive/refs/heads/main.zip) · [安装指南](#安装到-chrome) · [使用流程](#从对话到画布) · [反馈问题](https://github.com/whatoas/KnowledgeFlow/issues)
+
+</div>
+
+![KnowledgeFlow：把 ChatGPT 长对话变成一张知识树。打开知识画布，点击同步对话，点节点看详情。](docs/knowledgeflow-overview.svg)
 
 和 ChatGPT 聊一个方案，关键结论、修改理由和待验证的问题常常散在几十轮对话里。KnowledgeFlow 是一个 Chrome 扩展：它把当前对话中可用的内容按主题整理成知识树。想看全局就打开画布，想核对细节就切回原始对话。
 
@@ -18,10 +28,12 @@
 
 ## 安装到 Chrome
 
-1. 在仓库右上角点 **Code → Download ZIP**，解压。
+**安装方式：Chrome 开发者模式手动加载。** 当前没有 Chrome 网上应用店安装入口；无需运行构建命令、部署服务或配置额外 API 密钥。
+
+1. [下载 ZIP](https://github.com/whatoas/KnowledgeFlow/archive/refs/heads/main.zip)，解压。
 2. 在 Chrome 地址栏打开 `chrome://extensions/`，开启 **开发者模式**。
-3. 点击 **加载已解压的扩展程序**，选中包含 `manifest.json` 的目录。
-4. 刷新 ChatGPT 网页，打开一段对话，点击 **知识画布**。
+3. 点击 **加载已解压的扩展程序**，选中解压后包含 `manifest.json` 和 `content.js` 的 **KnowledgeFlow-main** 文件夹，不要选 ZIP 或它的上一级。
+4. 登录 ChatGPT，刷新已有网页标签并打开一段对话。页面内出现 **知识画布** 按钮，就可以开始使用。
 
 从旧版升级时，建议先导出备份，再覆盖原扩展目录并重新加载；第四版沿用上一版的本地存储键。
 
