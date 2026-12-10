@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "KnowledgeFlow for ChatGPT",
+  "version": "0.4.0",
+  "description": "将 ChatGPT 对话整理为可追问、批注和增量更新的知识树。",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
