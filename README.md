@@ -21,7 +21,7 @@
 ## 从对话到画布
 
 <p align="center">
-  <img src="docs/knowledgeflow-study-recut.gif" width="360" alt="复习时翻找旧对话，点击同步，把卡诺图问题归入组合逻辑分支，再展开节点查看答案。" />
+  <img src="docs/knowledgeflow-study-final.gif" width="360" alt="对话堆到 24 轮，卡诺图问题被淹没；同步后聊天卡片归入知识树，沿组合逻辑找到并展开答案。" />
 </p>
 
 **聊的时候可以跳着问，复习的时候顺着树看。**
